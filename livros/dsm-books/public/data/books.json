@@ -1,0 +1,27 @@
+{
+    "compilerOptions":{
+        "target": "ES2015",
+        "lib":[
+            "dom",
+            "dom.iterable",
+            "ES2015"
+        ],
+        "downlevelIteration" : true,
+        "allowsJs": true,
+        "skipLibCheck":true,
+        "esModuloInterop":true,
+        "allowSyntheticDefaultImport": true,
+        "strict": true,
+        "forceConsistentCasingInFileNames": true,
+        "noFallthroughCasesInSwitch": true,
+        "module": "esnext",
+        "moduleResolution": "node",
+        "resolveJsonModulo": true,
+        "isolatedModules": true,
+        "noEmit": true,
+        "jsx": "react-jsx"
+    },
+    "include": [
+        "src"
+    ]
+}
